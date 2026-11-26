@@ -19,19 +19,19 @@
       ]
     },
     {
-      "titleId": "PPSA10662",
-      "title": "The Last of Us 2 Remastered",
+      "titleId": "PPSA38500",
+      "title": "VI",
       "version": "1.002",
       "sizeBytes": 93093416141,
-      "posterUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/7f1d9478fabee95562ace660b90e89b0d87a620e1950874a.png",
+      "posterUrl": "https://img.pspkg.com/ps5/image/grand-theft-auto-vi.webp",
       "downloadLinks": [
         {
-          "name": "Data",
-          "url": "https://datanodes.to/1gwdlhi79m61"
+          "name": "GTA VI",
+          "url": "https://ep.vikingfile.com/download/slsDBulA2K/Grand%20Theft%20Auto%20VI%20%5BPPSA38500%5D%20%5Bv01.002%5D%20%5BPSPKG.com%5D.pkg?md5=rm3QRLwpMOy0zYMxEXmJYg&expires=1795904460"
         },
         {
           "name": "Viki",
-          "url": "https://vikingfile.com/f/XoEWAAn9nT"
+          "url": "https://vik1ngf1le.online/f/54VHFcPHGM"
         }
       ]
     },
